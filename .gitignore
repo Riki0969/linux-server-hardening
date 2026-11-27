@@ -1,0 +1,21 @@
+# Local configs may contain usernames, ports and key paths
+hardening.conf
+*.conf
+!hardening.conf.example
+
+# Logs and backups produced by test runs
+*.log
+*.bak.*
+
+# Never commit keys
+*.pem
+*.key
+id_*
+!*.pub.example
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

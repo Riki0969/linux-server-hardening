@@ -1,0 +1,28 @@
+# Example configuration for harden.sh
+# Copy it, edit it, then run:  sudo ./harden.sh --config hardening.conf
+# Command-line flags always override values from this file.
+# Only simple KEY=VALUE lines are read: the file is never executed.
+
+NEW_USER=deploy
+
+# Public key string OR a file with one or more keys (leave both empty to copy root's keys)
+SSH_KEY=""
+SSH_KEY_FILE=/root/deploy_id_ed25519.pub
+
+SSH_PORT=2222
+
+# Extra UFW allow rules, comma separated
+EXTRA_PORTS=80/tcp,443/tcp
+
+# true = sudo without password (handy for automation, less secure)
+SUDO_NOPASSWD=false
+
+# Let unattended-upgrades reboot at this time when a kernel update needs it (empty = never)
+AUTO_REBOOT_TIME=03:30
+
+# fail2ban tuning
+F2B_BANTIME=1h
+F2B_FINDTIME=10m
+F2B_MAXRETRY=5
+
+LOG_FILE=/var/log/server-hardening.log

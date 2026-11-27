@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+  <rect width="960" height="400" rx="12" fill="#0d1117"/>
+  <rect x="0" y="0" width="960" height="36" rx="12" fill="#161b22"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/><circle cx="44" cy="18" r="6" fill="#ffbd2e"/><circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="480" y="190" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" text-anchor="middle">Verification</text>
+  <text x="480" y="232" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle">Screenshot placeholder - replace with docs/screenshots/verification.png</text>
+</svg>
