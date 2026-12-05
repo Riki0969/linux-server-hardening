@@ -205,7 +205,7 @@ CI runs ShellCheck and a dry-run smoke test on every push.
 ## Need this done on your server?
 
 I set up and secure Linux VPS (Ubuntu/Debian) for small businesses and developers: hardening, Docker, HTTPS, backups and monitoring.
-Contact me on [Fiverr](https://www.fiverr.com/YOUR_FIVERR_USERNAME) or [Upwork](https://www.upwork.com/freelancers/YOUR_UPWORK_ID).
+Contact me on [Fiverr](https://www.fiverr.com/matrix0393) or [Upwork](https://www.upwork.com/freelancers/~01a4c7bf7079392d3d).
 
 ## License
 
