@@ -1,6 +1,6 @@
 # linux-server-hardening
 
-[![lint](https://github.com/Riki0969/linux-server-hardening/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/Riki0969/linux-server-hardening/actions/workflows/shellcheck.yml)
+[![lint](https://github.com/riccardocosta-dev/linux-server-hardening/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/riccardocosta-dev/linux-server-hardening/actions/workflows/shellcheck.yml)
 ![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)
 ![Ubuntu | Debian](https://img.shields.io/badge/Ubuntu%20%7C%20Debian-supported-E95420?logo=ubuntu&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
@@ -43,7 +43,7 @@ A single, dependency-free Bash script that applies the hardening steps every new
 
 ```bash
 # On the server, as root
-git clone https://github.com/Riki0969/linux-server-hardening.git
+git clone https://github.com/riccardocosta-dev/linux-server-hardening.git
 cd linux-server-hardening
 
 # 1. Preview everything (no changes)
@@ -198,9 +198,9 @@ CI runs ShellCheck and a dry-run smoke test on every push.
 
 ## Related projects
 
-- [vps-setup-checklist](https://github.com/Riki0969/vps-setup-checklist): the full step-by-step VPS setup guide this script automates
-- [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack): next step, deploy apps with HTTPS
-- [python-automation-toolkit](https://github.com/Riki0969/python-automation-toolkit): uptime monitoring and backups
+- [vps-setup-checklist](https://github.com/riccardocosta-dev/vps-setup-checklist): the full step-by-step VPS setup guide this script automates
+- [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack): next step, deploy apps with HTTPS
+- [python-automation-toolkit](https://github.com/riccardocosta-dev/python-automation-toolkit): uptime monitoring and backups
 
 ## Need this done on your server?
 
